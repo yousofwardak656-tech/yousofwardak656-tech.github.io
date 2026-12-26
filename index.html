@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yousof Wardak — Personal Site</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --card: #161b22;
+      --text: #e6edf3;
+      --muted: #9da7b3;
+      --accent: #38bdf8;
+      --border: #30363d;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px 16px 56px;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    header {
+      background: linear-gradient(135deg, #111827, #1e293b);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+      margin-bottom: 20px;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.8rem;
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 2rem; margin-bottom: 8px; }
+    .subtitle { color: var(--muted); max-width: 60ch; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    h2 {
+      font-size: 1.05rem;
+      margin-bottom: 10px;
+      color: var(--accent);
+    }
+    ul { padding-left: 18px; color: var(--muted); }
+    li { margin-bottom: 6px; }
+    .links a {
+      display: inline-block;
+      margin-right: 12px;
+      margin-top: 8px;
+      color: var(--text);
+      background: #21262d;
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.92rem;
+    }
+    .links a:hover { border-color: var(--accent); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="tag">Afghanistan • Student &amp; Builder</span>
+      <h1>Yousof Wardak</h1>
+      <p class="subtitle">
+        Secondary school student, English learner, combat-sports athlete, chess tactician,
+        and aspiring neurosurgeon sharing notes, projects, and reflections.
+      </p>
+      <div class="links">
+        <a href="https://github.com/yousofwardak666-tech" target="_blank" rel="noopener">GitHub</a>
+        <a href="#focus">Focus Areas</a>
+        <a href="#projects">Highlights</a>
+      </div>
+    </header>
+
+    <div class="grid">
+      <section id="focus">
+        <h2>Focus Areas</h2>
+        <ul>
+          <li>Academic studies &amp; future neurosurgery path</li>
+          <li>Extended English speaking &amp; writing</li>
+          <li>Wrestling, MMA, gymnastics &amp; conditioning</li>
+          <li>Rapid chess tactics &amp; math puzzles</li>
+        </ul>
+      </section>
+
+      <section id="projects">
+        <h2>Highlights</h2>
+        <ul>
+          <li>Personal web experiments &amp; static pages</li>
+          <li>Anime, manga &amp; lore breakdowns</li>
+          <li>Candid mobile photography edits</li>
+          <li>Humorous Persian poetry &amp; wordplay</li>
+        </ul>
+      </section>
+    </div>
+
+    <footer>
+      Built with plain HTML &amp; CSS for GitHub Pages.
+    </footer>
+  </div>
+</body>
+</html>
